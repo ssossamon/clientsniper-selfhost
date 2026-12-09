@@ -32,7 +32,7 @@ The extension is in the `downloads` folder of your site (`https://YOUR-SITE.netl
 An easier one-click version of this step is planned.
 
 ## Updates
-The app tells you in the left sidebar when a newer version exists. To update: download a backup first (Settings). Then open your copy of the project on GitHub. If you see a **Sync fork** button, click it and then **Update branch**: Netlify redeploys by itself. If you do not see it, contact the seller for the update steps for your copy.
+The app tells you in the left sidebar when a newer version exists. Your copy keeps working as it is until you choose to update. To update: download a backup first (Settings), then follow the update steps the seller sends you for your copy. A one-click automatic update is planned.
 
 ## Good to know
 - **Netlify's free plan** has a monthly credit allowance. One person's use is tiny (AI requests go from your browser straight to your AI provider, not through Netlify). If a busy site runs out, Netlify pauses it until the next month or you upgrade.

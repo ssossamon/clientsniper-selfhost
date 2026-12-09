@@ -29,7 +29,7 @@ export function makeSetupHandler({ env = process.env, store = () => getStore({ n
       add('license', 'Your license key is accepted', !!l, l ? `${l.tier === 'agency' ? 'Agency' : 'Pro'} plan` : 'Not accepted', 'Check the key, that it was not refunded, and that it is not already used on more sites than your plan allows.');
     }
     const version = manifest.version || '';
-    if (version && latest?.version) add('version', 'You have the latest version', !newer(latest.version, version), newer(latest.version, version) ? `You have ${version}; ${latest.version} is available.` : `Version ${version}`, 'Download a backup first. Then in GitHub open your copy of the project: if you see "Sync fork", click it and then "Update branch" (Netlify redeploys by itself). If not, contact the seller for the update steps.');
+    if (version && latest?.version) add('version', 'You have the latest version', !newer(latest.version, version), newer(latest.version, version) ? `You have ${version}; ${latest.version} is available.` : `Version ${version}`, 'Your copy keeps working as it is. When you want to update, download a backup first, then follow the update steps the seller sends you (a one-click update is planned).');
     return json({ ok: checks.every((c) => c.ok), version, checks });
   };
 }
