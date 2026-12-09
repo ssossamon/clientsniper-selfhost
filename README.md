@@ -7,7 +7,7 @@ Run your own copy of ClientSniper AI in your own Netlify account. Your contacts 
 **You need:** a free GitHub account, a free Netlify account, and a valid **Agency** license key for ClientSniper AI.
 
 1. Click the button above, sign in with GitHub, and let Netlify copy this project into your account.
-2. When Netlify asks for **CSN_ADMIN_KEY**, make up a long password (20 or more letters and numbers) and keep it safe.
+2. If Netlify asks for **CSN_ADMIN_KEY**, make up a long password (20 or more letters and numbers) and keep it safe. If it does not ask, add it yourself afterwards and rebuild once: step 1 of [SETUP.md](SETUP.md) shows exactly where.
 3. Open `https://YOUR-SITE.netlify.app/setup/` to check everything works, then follow [SETUP.md](SETUP.md).
 
 Version 2.6.0. This is a licensed product, not open source: see [LICENSE.txt](LICENSE.txt).

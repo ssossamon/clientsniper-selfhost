@@ -10,8 +10,13 @@ You are running your own copy of ClientSniper AI in your own Netlify account. Yo
 ## 1. Put it on your Netlify
 1. Click your deploy link: https://app.netlify.com/start/deploy?repository=https%3A%2F%2Fgithub.com%2Fssossamon%2Fclientsniper-selfhost#CSN_ADMIN_KEY=
 2. Sign in with GitHub when asked. Netlify makes a copy of the project in your GitHub and builds your site.
-3. When it asks for **CSN_ADMIN_KEY**, invent a long password (20 or more letters and numbers) and paste it in. Keep it somewhere safe. It protects your setup page.
-4. Click Deploy and wait a minute or two. Netlify shows your site address (https://something.netlify.app).
+3. Click Deploy and wait a minute or two. Netlify shows your site address (https://something.netlify.app). If the screen asks for **CSN_ADMIN_KEY**, follow step 4 on that screen. If it does not ask, that is normal: your setup page stays locked until you add the password yourself, as below.
+4. **Add your admin password** (this protects your setup page). In Netlify open your new site, then **Project configuration**, then **Environment variables**, then **Add a variable**.
+   - **Key** (the name box): type exactly `CSN_ADMIN_KEY`. Never put your password in this box.
+   - **Value** (the box under "Production"): make up a long password of 20 or more letters and numbers, no spaces, and keep it somewhere safe.
+   - **Secret / scopes:** if you tick "Contains secret values", also tick **Functions**. If you leave secret unticked, "All scopes" is fine.
+   - Click **Save variable**. The list should now show `CSN_ADMIN_KEY`.
+5. **Rebuild once so the site picks it up.** Open **Deploys**, click **Trigger deploy**, then **Deploy project**, and wait for "Published". A new password is only noticed after a rebuild.
 
 ## 2. Check that it works
 1. Open `https://YOUR-SITE.netlify.app/setup/`.

@@ -9,7 +9,7 @@ export function makeSetupHandler({ env = process.env, store = () => getStore({ n
   return async (req) => {
     if (req.method !== 'GET') return json({ error: 'Method not allowed' }, 405);
     const admin = String(env.CSN_ADMIN_KEY || '');
-    if (admin.length < 16) return json({ error: 'Setup is locked because CSN_ADMIN_KEY is missing or shorter than 16 characters. In Netlify open Site configuration, then Environment variables, add CSN_ADMIN_KEY with a long password only you know, and redeploy.' }, 503);
+    if (admin.length < 16) return json({ error: 'Setup is locked because CSN_ADMIN_KEY is missing or shorter than 16 characters. In Netlify open your site, then Project configuration, then Environment variables, and add a variable. Put exactly CSN_ADMIN_KEY in the Key box and a long password (20+ letters and numbers) in the Value box under Production. If you tick secret, also tick Functions. Then open Deploys, Trigger deploy, Deploy project: a new password is only noticed after a rebuild.' }, 503);
     const sent = String(req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
     if (!safeEq(admin, sent)) return json({ error: 'That admin password is not right.' }, 401);
 
