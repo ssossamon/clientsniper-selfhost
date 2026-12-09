@@ -1,0 +1,13 @@
+ClientSniper AI: self-hosted edition. Licence notice (draft, pending legal review)
+
+Copyright (c) 2026 ClientSniper AI. All rights reserved.
+
+This software is licensed, not sold. It is NOT open source.
+
+You may run it for your own use, on the number of sites your plan allows, while you hold a valid license key. The license key is checked with the seller's license server.
+
+You may not: redistribute, resell or sublicense this software; remove or bypass the license check; or share your license key.
+
+This software is provided "as is", without warranty of any kind. Modified copies are not supported.
+
+Your use is also governed by the self-hosted edition terms you accepted when you bought your license.

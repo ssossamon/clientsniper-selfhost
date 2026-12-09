@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Set up your ClientSniper</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:32px auto;padding:0 16px;color:#1c2433}h1{font-size:24px}label{display:block;margin-top:14px;font-weight:700}input{width:100%;padding:10px;border:1px solid #c9d2e0;border-radius:8px;font:inherit;box-sizing:border-box}button{margin-top:16px;padding:12px 18px;border:0;border-radius:8px;background:#c2410c;color:#fff;font-weight:700;font-size:16px;cursor:pointer}.row{margin:10px 0;padding:10px 12px;border-radius:8px;background:#f3f6fb}.ok{border-left:5px solid #15803d}.bad{border-left:5px solid #b42318;background:#fff3f0}.fix{margin-top:4px;color:#7a271a}small{color:#5d6b80}</style></head>
+<body><h1>Set up your ClientSniper</h1>
+<p>This page checks that your own copy is working. Nothing you type here is stored.</p>
+<label for="admin">Admin password <small>(the CSN_ADMIN_KEY you set in Netlify)</small></label><input id="admin" type="password" autocomplete="off">
+<label for="lic">License key <small>(optional: checks it is accepted)</small></label><input id="lic" type="password" autocomplete="off">
+<button id="run" type="button">Run the checks</button>
+<div id="out" role="status" aria-live="polite"></div>
+<p><a href="/app/">Open ClientSniper</a></p>
+<script src="setup.js"></script></body></html>

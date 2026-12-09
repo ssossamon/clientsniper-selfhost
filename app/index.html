@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClientSniper AI — App</title>
+<link rel="icon" href="/assets/icon.png">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<meta name="theme-color" content="#0b1b33">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ClientSniper">
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link href="/assets/fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="/app/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside>
+    <div class="logo"><div class="mark"></div><div>Client<span class="sn">Sniper</span><small>Find · Engage · Call · Book</small></div><button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">☰ Menu</button></div>
+    <div class="wsbox" id="wsbox"></div>
+    <div class="campbox"><select id="campSel" title="Active campaign"></select></div>
+    <nav class="nav" id="nav">
+      <button data-view="today">🏠 Today</button>
+      <button data-view="employee">🤖 AI Sales Employee</button>
+      <div class="navlabel">Find</div>
+      <button data-view="finder">🔭 Prospect Finder</button>
+      <button data-view="hunter">🎯 Competitor Hunter</button>
+      <div class="navlabel">Engage</div>
+      <button data-view="campaigns">🧩 Campaign Builder</button>
+      <button data-view="queue">📤 Send Queue</button>
+      <button data-view="planner">📅 Planner</button>
+      <button data-view="conversations">💬 Conversation Finder</button>
+      <button data-view="community">💬 Community Command Center</button>
+      <button data-view="inbox">📥 Unified Inbox</button>
+      <button data-view="swipe">🗂️ Swipe File</button>
+      <div class="navlabel">Call &amp; book</div>
+      <button data-view="voice">🎙️ AI Voice Reps</button>
+      <button data-view="calls">📞 Call Manager</button>
+      <button data-view="meetings">📅 Appointments</button>
+      <div class="navlabel">Office</div>
+      <button data-view="crm">📇 CRM</button>
+      <button data-view="studio">✍️ Content Studio</button>
+      <button data-view="analytics">📊 Analytics</button>
+      <button data-view="extension">🧩 Chrome Extension</button>
+      <button data-view="workspaces">🏢 Client Workspaces</button>
+      <button data-view="plans">⭐ Plans &amp; Upgrades</button>
+      <button data-view="settings">⚙️ Settings</button>
+    </nav>
+    <div class="tierbox" id="tierbox"></div>
+    <div class="verbox" id="verbox" aria-live="polite"></div>
+  </aside>
+  <main id="view"></main>
+</div>
+<script type="module" src="/app/js/app.js"></script>
+<script type="module" src="/app/js/byo.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "ClientSniper AI",
+  "short_name": "ClientSniper",
+  "description": "Your AI sales employee: find prospects, write every message, book the calls.",
+  "id": "/app/",
+  "start_url": "/app/#today",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#0b1b33",
+  "theme_color": "#0b1b33",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "AI Sales Employee", "url": "/app/#employee" },
+    { "name": "Send Queue", "url": "/app/#queue" },
+    { "name": "CRM", "url": "/app/#crm" }
+  ]
+}
