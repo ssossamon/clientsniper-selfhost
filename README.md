@@ -10,4 +10,4 @@ Run your own copy of ClientSniper AI in your own Netlify account. Your contacts 
 2. When Netlify asks for **CSN_ADMIN_KEY**, make up a long password (20 or more letters and numbers) and keep it safe.
 3. Open `https://YOUR-SITE.netlify.app/setup/` to check everything works, then follow [SETUP.md](SETUP.md).
 
-Version 2.5.0. This is a licensed product, not open source: see [LICENSE.txt](LICENSE.txt).
+Version 2.6.0. This is a licensed product, not open source: see [LICENSE.txt](LICENSE.txt).

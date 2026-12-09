@@ -1,6 +1,8 @@
 // Runs the setup checks. The passwords are sent only to this site's own /api/setup and are not saved anywhere.
 (function () {
   var out = document.getElementById('out');
+  var addr = document.getElementById('addr'); addr.value = location.origin;
+  document.getElementById('copy').addEventListener('click', function () { addr.select(); try { navigator.clipboard.writeText(addr.value); } catch (e) { document.execCommand('copy'); } document.getElementById('copy').textContent = 'Copied'; });
   function show(html) { out.innerHTML = html; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   document.getElementById('run').addEventListener('click', function () {

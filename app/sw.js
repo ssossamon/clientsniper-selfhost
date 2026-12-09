@@ -1,6 +1,6 @@
 // ClientSniper app shell service worker: network first, so a deploy is picked up on the next load;
 // the cached copy is used only when offline. The license server, AI providers and other sites are never touched.
-const CACHE = 'csn-shell-v31';
+const CACHE = 'csn-shell-v32';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);

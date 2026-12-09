@@ -5,6 +5,10 @@
 <p>This page checks that your own copy is working. Nothing you type here is stored.</p>
 <label for="admin">Admin password <small>(the CSN_ADMIN_KEY you set in Netlify)</small></label><input id="admin" type="password" autocomplete="off">
 <label for="lic">License key <small>(optional: checks it is accepted)</small></label><input id="lic" type="password" autocomplete="off">
+<h2>Your site address</h2>
+<p>Paste this into the Chrome extension's Settings, under "Your ClientSniper address":</p>
+<input id="addr" readonly><button id="copy" type="button">Copy</button>
+<h2>Check your setup</h2>
 <button id="run" type="button">Run the checks</button>
 <div id="out" role="status" aria-live="polite"></div>
 <p><a href="/app/">Open ClientSniper</a></p>

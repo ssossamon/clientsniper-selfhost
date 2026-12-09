@@ -1,4 +1,4 @@
-# ClientSniper AI: set up your own copy (2.5.0)
+# ClientSniper AI: set up your own copy (2.6.0)
 
 You are running your own copy of ClientSniper AI in your own Netlify account. Your contacts stay in your browser, your cloud backups go to your own storage, and the seller never holds your data. This guide takes about 15 minutes.
 
@@ -24,12 +24,11 @@ You are running your own copy of ClientSniper AI in your own Netlify account. Yo
 3. Settings also has **Download backup** and **Encrypted cloud backup**. The cloud copy is stored in your own Netlify, encrypted with a passphrase only you know.
 
 ## 4. The Chrome extension
-The extension is in the `downloads` folder of your site (`https://YOUR-SITE.netlify.app/downloads/clientsniper-extension.zip`). By default it talks to the seller's site, so point it at yours:
-1. Unzip it. Open `config.js` and change the address on line 2 to your own site address.
-2. Open `manifest.json` and replace `https://clientsniper-ai.netlify.app` with your site address in the two places it appears (one ends in `/*`, the other in `/app/*`).
-3. In `chrome://extensions` turn on Developer mode, click Load unpacked and pick the folder.
-
-An easier one-click version of this step is planned.
+The extension is in the `downloads` folder of your site (`https://YOUR-SITE.netlify.app/downloads/clientsniper-extension.zip`).
+1. Unzip it. In `chrome://extensions` turn on Developer mode, click **Load unpacked** and pick the unzipped folder.
+2. Click the extension's icon to open its side panel, then open **Settings**.
+3. In **Your ClientSniper address** paste your site address (your setup page shows it with a Copy button) and click **Save**. Chrome asks permission to connect to that one address: click **Allow**.
+4. Reload your ClientSniper tab. The left sidebar of the app should now show the extension's version with a tick.
 
 ## Updates
 The app tells you in the left sidebar when a newer version exists. Your copy keeps working as it is until you choose to update. To update: download a backup first (Settings), then follow the update steps the seller sends you for your copy. A one-click automatic update is planned.
