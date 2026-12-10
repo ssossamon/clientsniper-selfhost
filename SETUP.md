@@ -39,7 +39,7 @@ The extension is in the `downloads` folder of your site (`https://YOUR-SITE.netl
 The app tells you in the left sidebar when a newer version exists. Your copy keeps working as it is until you choose to update. To update: download a backup first (Settings), then follow the update steps the seller sends you for your copy. A one-click automatic update is planned.
 
 ## Good to know
-- **Netlify's free plan** has a monthly credit allowance. One person's use is tiny (AI requests go from your browser straight to your AI provider, not through Netlify). If a busy site runs out, Netlify pauses it until the next month or you upgrade.
+- **Netlify's free plan** has a monthly credit allowance (300 credits a month when this guide was written; check netlify.com/pricing). One person's use of the app is tiny: AI requests go from your browser straight to your AI provider, not through Netlify. What uses credits is **rebuilding the site**: each deploy costs about 15 credits, so the free allowance covers roughly 20 rebuilds a month. Rebuild only when you need to (for example after changing a setting). If a site runs out of credits, Netlify pauses it until the next month or you upgrade.
 - **Your own legal pages.** The seller's terms and privacy pages are not included. If you use this for clients, publish your own.
 - **One license, limited sites.** Running your own copy is part of the Agency plan, which allows up to 3 sites. Remove an old site or contact support to move one.
 - **Support.** Contact the seller with the output of your setup page.
